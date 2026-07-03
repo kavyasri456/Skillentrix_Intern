@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume Screening Assistant",
+  "description": "An advanced tool for recruiters to screen resumes against job descriptions, calculate match scores, and generate detailed screening evaluations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
